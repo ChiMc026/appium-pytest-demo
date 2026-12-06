@@ -1,0 +1,29 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== pytest =====
+.pytest_cache/
+
+# ===== 运行产物 / 调试文件（每次 pytest 生成，不进版本控制）=====
+*.log
+*.xml
+
+# pytest 报告：排除每次运行生成的 report.html，保留仓库附带的示例报告
+reports/*
+!reports/report_sample.html
+
+# ===== IDE / 编辑器 =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 操作系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store
